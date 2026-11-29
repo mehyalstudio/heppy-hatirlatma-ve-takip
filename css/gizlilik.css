@@ -1,0 +1,32 @@
+/* Gizlilik politikası ve kullanım koşulları sayfaları (public/gizlilik.html, public/kullanim-kosullari.html): web'de tek başına açılınca sade,
+   okunaklı görünüm; açık/koyu tema; renk uygulamanın Standart (turuncu) rengi */
+:root { --bg: #faf6f2; --ink: #1f1712; --muted: #6f6259; --brand: #c2410c; --card: #fff; --line: #efe4da; --soft: #fff1e6; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #14100d; --ink: #f3ede8; --muted: #b3a69c; --brand: #fdba74; --card: #1e1813; --line: #33281f; --soft: #2a1d13; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+main { max-width: 760px; margin: 24px auto; padding: 32px 28px 40px; border: 1px solid var(--line); border-radius: 24px; background: var(--card); }
+h1 { margin: 0 0 4px; font-size: 1.9rem; letter-spacing: -.02em; color: var(--brand); }
+h2 { margin: 30px 0 8px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 1.12rem; }
+p, li { color: var(--ink); }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-left: 20px; }
+li + li { margin-top: 8px; }
+.gz-app { margin: 0 0 16px; color: var(--muted); font-size: 1.05rem; }
+.gz-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 8px; padding: 14px 16px; border-radius: 16px; background: var(--soft); }
+.gz-meta dt { color: var(--muted); font-size: .78rem; font-weight: 700; }
+.gz-meta dd { margin: 2px 0 0; font-size: .92rem; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .gz-meta { grid-template-columns: minmax(0, 1fr); } }
+.gz-summary { padding: 16px 18px; border-radius: 18px; background: var(--soft); border-left: 4px solid var(--brand); }
+.gz-summary p { margin-bottom: 8px; }
+.gz-summary ul { margin: 0; }
+.gz-contact { font-weight: 700; color: var(--brand); }
+@media (max-width: 600px) { main { margin: 0; padding: 24px 18px 36px; border: 0; border-radius: 0; } }
+/* Web'de üstte logo ve ana sayfaya dönüş (uygulamada yalnız <main> gösterilir, bu başlık görünmez) */
+.gz-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 760px; margin: 18px auto 0; padding: 0 8px; }
+.gz-brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
+.gz-brand img { border-radius: 10px; }
+.gz-brand span { display: grid; line-height: 1.1; }
+.gz-brand b { font-size: 1.05rem; }
+.gz-brand small { color: var(--muted); font-size: .75rem; font-weight: 650; }
+.gz-home { padding: 8px 14px; border-radius: 999px; background: var(--soft); color: var(--brand); font-weight: 700; text-decoration: none; }
+@media (max-width: 600px) { .gz-top { margin: 0; padding: 14px 16px; } }
