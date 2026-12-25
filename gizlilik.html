@@ -18,7 +18,7 @@
     <p class="gz-app">Heppy: Hatırlatma ve Takip</p>
 
     <dl class="gz-meta">
-      <div><dt>Son güncelleme</dt><dd>29 Kasım 2026</dd></div>
+      <div><dt>Son güncelleme</dt><dd>25 Aralık 2026</dd></div>
       <div><dt>Uygulama kapsamı</dt><dd>Android mobil uygulama</dd></div>
       <div><dt>İletişim</dt><dd><a class="gz-contact" href="mailto:mehyalstudio@gmail.com">mehyalstudio@gmail.com</a></dd></div>
     </dl>
@@ -35,11 +35,11 @@
     <h2>2. Cihazda Saklanan Veriler</h2>
     <p>Uygulama yalnızca kullanıcının elle girdiği aşağıdaki bilgileri cihazın yerel depolama alanında tutar:</p>
     <ul>
-      <li><b>Profil ve görünüm:</b> İsteğe bağlı profil adı ve tema/renk gibi görünüm tercihleri.</li>
+      <li><b>Profil ve görünüm:</b> İsteğe bağlı profil adı, tema/renk gibi görünüm tercihleri ve menüde gizlenen bölümler.</li>
       <li><b>Takip ve varlıklar:</b> Hatırlatmalar, varlık kayıtları (ev, araç, evcil hayvan, aile üyesi, cihaz/eşya ve özel alanlar), yakıt dolum geçmişi ve trafik cezası kayıtları.</li>
       <li><b>Listeler ve planlar:</b> Alışveriş listeleri, yapılacaklar listeleri, notlar ve ödeme planları.</li>
       <li><b>Sağlık ve rutin:</b> İlaç, su tüketimi, aşı, tansiyon, kan şekeri, kilo/vücut kitle indeksi ve döngü takibi kayıtları ile rutin programları.</li>
-      <li><b>Finans ve bütçe:</b> Kasa mevcudu, gelir-gider hareketleri, aylık bütçe sınırları, alacak-verecek kayıtları, taksit planları ve gider paylaşımı hesapları.</li>
+      <li><b>Finans ve bütçe:</b> Hesaplar (nakit, banka, kredi kartı, birikim) ve bakiyeleri, kredi kartının son ödeme ve hesap kesim günleri, hesaplar arası aktarmalar, gelir-gider hareketleri, her ay tekrarlanan düzenli gelir ve giderler, aylık bütçe sınırları, alacak-verecek kayıtları, taksit planları ve gider paylaşımı hesapları.</li>
       <li><b>Abonelik durumu (yalnız Google Play sürümü):</b> Premium aboneliğin açık olup olmadığı bilgisi.</li>
     </ul>
     <p>Uygulama cihazın konum, rehber, galeri/fotoğraf veya kimlik bilgilerine erişmez ve bu verileri okumaz. Yalnızca kullanıcının geri yükleme için elle seçtiği yedek dosyasına ve otomatik yedek klasöründe kendi oluşturduğu yedek dosyalarına erişir.</p>
@@ -61,7 +61,7 @@
       <li><b>Tamamlanan tek seferlik hatırlatmalar:</b> Tamamlandığı aydan itibaren aynı 1 yıllık süre boyunca saklanır; silinmeden önce aynı bildirimle haber verilir.</li>
       <li><b>Su ve ilaç dozu kayıtları:</b> Aynı 1 yıllık süre boyunca saklanır; daha eski kayıtlar otomatik olarak silinir.</li>
       <li><b>Uygulama içi bildirim geçmişi:</b> Son 6 ay saklanır; daha eski bildirimler otomatik olarak silinir.</li>
-      <li><b>Kasa geçmişi:</b> Kasa tutarındaki değişikliklerin geçmişinden en yeni 5000 satır saklanır; daha eskileri otomatik olarak silinir.</li>
+      <li><b>Eski kasa geçmişi:</b> Önceki sürümlerden kalan kasa geçmişi satırlarından en yeni 5000'i saklanır; yeni satır eklenmez.</li>
       <li><b>Diğer tüm kayıtlar:</b> Kullanıcı tarafından silinene, Ayarlar › Tüm verileri sil işlevi kullanılana veya uygulama cihazdan kaldırılana kadar cihazda tutulur.</li>
     </ul>
 
@@ -93,7 +93,8 @@
       <li><b>Tam ekran bildirim ve diğer uygulamaların üzerinde gösterme:</b> İlaç ve su saatinde onay ekranını kilit ekranının üstünde açmak için.</li>
       <li><b>Pil optimizasyonundan muafiyet isteği:</b> Pil tasarrufunun bildirimleri geciktirmemesi için; izni kullanıcı verir ve ayarlardan geri alabilir.</li>
     </ul>
-    <p>Bildirim içerikleri cihazın kilit ekranında görünebilir. Döngü hatırlatmaları mahremiyet için yalnızca "Döngü hatırlatması" başlığıyla gösterilir.</p>
+    <p>Bildirim içerikleri cihazın kilit ekranında görünebilir. Döngü hatırlatmaları mahremiyet için yalnızca "Döngü hatırlatması" başlığıyla gösterilir.
+      Menüde gizlenen bölümlerin bildirimleri gönderilmez; bu bölümler ana sayfada, takvimde, aramada ve takvim dosyasında da gösterilmez, kayıtları ise silinmez.</p>
 
     <h2>8. Google Play ve İşletim Sistemi Hizmetleri</h2>
     <p>Uygulama doğrudan çökme raporu veya kullanım istatistiği toplamaz. Ancak uygulama Google Play üzerinden indirildiyse ve cihaz ayarlarında
@@ -116,8 +117,8 @@
     <h2>10. Sağlık ve Finansal Bilgilendirme (Sorumluluk Sınırı)</h2>
     <div class="gz-summary">
       <p><b>Önemli Bilgilendirme</b></p>
-      <p>Uygulamadaki sağlık (ilaç, su, aşı, tansiyon, şeker, kilo, döngü) ve finans/ceza (kasa, bütçe, alacak-verecek, taksit, gider paylaşımı, trafik cezası vade ve
-        gecikme zammı hesaplamaları) bölümleri yalnızca bireysel takip amacıyla sunulur. Uygulamadaki referans aralıkları, durum etiketleri ve hesaplamalar genel bilgilendirme
+      <p>Uygulamadaki sağlık (ilaç, su, aşı, tansiyon, şeker, kilo, döngü) ve finans/ceza (hesaplar, kredi kartı dönem borcu ve son ödeme günü, düzenli gelir-gider, bütçe, alacak-verecek, taksit, gider paylaşımı,
+        trafik cezası vade ve gecikme zammı hesaplamaları) bölümleri yalnızca bireysel takip amacıyla sunulur. Uygulamadaki referans aralıkları, durum etiketleri ve hesaplamalar genel bilgilendirme
         niteliğindedir; tıbbi, hukuki veya finansal danışmanlık ya da tavsiye yerine geçmez. Uygulama, Google Play üzerinden alınan Premium abonelik dışında hiçbir ödeme,
         para transferi veya kredi işlemi gerçekleştirmez.</p>
     </div>
